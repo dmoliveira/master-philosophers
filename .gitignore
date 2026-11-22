@@ -1,3 +1,5 @@
 .opencode/
 .beads/
 *.log
+site/
+.DS_Store
