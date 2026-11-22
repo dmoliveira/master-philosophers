@@ -10,6 +10,7 @@ MD_FILES = [
     if ".git/" not in p.as_posix()
     and ".beads/" not in p.as_posix()
     and ".opencode/" not in p.as_posix()
+    and p.exists()
 ]
 
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*)$", re.M)
