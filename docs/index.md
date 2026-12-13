@@ -21,6 +21,35 @@ Epictetus and decide what you still owe them.
 
 </div>
 
+<div class="decision-card" markdown="1">
+
+One minute · Try the distinction
+
+## Which outcome is yours to choose?
+
+<details name="choice" markdown="1">
+<summary>My friend forgives me.</summary>
+
+You can hope for forgiveness, but your friend decides whether to give it. What part of the apology could you still improve?
+
+</details>
+
+<details name="choice" markdown="1">
+<summary>I acknowledge the harm I caused.</summary>
+
+That is within your control. You can name the harm, offer a repair and leave room for a reply. Try writing that apology in one sentence.
+
+</details>
+
+<details name="choice" markdown="1">
+<summary>We both feel better tomorrow.</summary>
+
+Feelings can take longer than you expect. Choose a concrete action for tomorrow instead of setting a deadline for relief.
+
+</details>
+
+</div>
+
 <div class="study-paths" markdown="1">
 
 ## Choose a path

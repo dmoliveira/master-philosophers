@@ -228,6 +228,15 @@
   .first-reading > p:last-child a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
+.decision-card { margin: 1.25rem 0 1.8rem; border-radius: .9rem; background: #123e39; color: #f9f4e6; padding: clamp(1rem,3vw,1.6rem); }
+.md-typeset .decision-card > p { letter-spacing: .11em; text-transform: uppercase; color: #ffcf89; font-size: .64rem; font-weight: 700; margin: 0; }
+.md-typeset .decision-card h2 { color: inherit; font: 500 clamp(1.35rem,3vw,1.85rem)/1.2 var(--reading-serif); margin: .45rem 0 1rem; }
+.md-typeset .decision-card details { border: 1px solid #729b8e; border-radius: .5rem; padding: 0; background: #1d4a44; color: inherit; margin: .5rem 0; font-size: .82rem; overflow: hidden; }
+.md-typeset .decision-card summary { margin: 0; color: inherit; background: none; padding: .7rem 1rem; cursor: pointer; }
+.md-typeset .decision-card summary::before, .md-typeset .decision-card summary::after { display: none; }
+.md-typeset .decision-card summary { display: list-item; list-style: disclosure-closed inside; }
+.md-typeset .decision-card [open] summary { list-style-type: disclosure-open; color: #ffe1b5; }
+.decision-card details p { margin: 0; padding: 0 1rem .95rem; }
 @media print {
   .first-reading {
     background: none;
