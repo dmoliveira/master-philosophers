@@ -17,6 +17,7 @@ Epictetus and decide what you still owe them.
 
 [Start the 15-minute lesson](how-to-use-this-site.md){ .md-button .md-button--primary }
 [Browse 32 thinkers](authors.md)
+[Choose a path ↓](#choose-a-path)
 
 </div>
 

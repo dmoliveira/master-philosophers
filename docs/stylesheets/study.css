@@ -98,8 +98,10 @@
 
 /* The homepage is a single reading invitation followed by three study paths. */
 .first-reading {
-  background: url("../assets/hero-banner.svg") no-repeat right center / 45% 100%;
-  padding: 2.5rem 48% 2.5rem 0;
+  background: url("../assets/hero-banner.svg") no-repeat right 4% center / 42% 92%, var(--md-code-bg-color);
+  padding: 2.6rem 49% 2.6rem clamp(1.2rem, 4vw, 3.1rem);
+  border-radius: 1.4rem;
+  border: 1px solid var(--rule);
 }
 
 .first-reading > p:first-child {
@@ -148,23 +150,47 @@
 }
 
 .study-paths h2 {
-  margin-top: 1rem;
+  margin-top: 2rem;
+  font-size: 1.8rem;
 }
 
 .study-paths ol {
   display: grid;
-  gap: 1.4rem;
+  gap: .9rem;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   list-style: none;
   padding: 0;
 }
 
 .md-typeset .study-paths ol li {
-  border-top: 1px solid var(--rule);
+  border: 1px solid var(--rule);
+  border-radius: .9rem;
   color: var(--md-default-fg-color--light);
   margin: 0;
-  padding-top: .8rem;
+  padding: 1.15rem;
   position: relative;
+}
+
+.md-typeset .study-paths li:is(:hover, :focus-within) {
+  background: var(--md-code-bg-color);
+  border-color: var(--md-typeset-a-color);
+}
+
+.study-paths li::after {
+  content: "↗";
+  position: absolute;
+  top: 1.1rem;
+  right: 1.1rem;
+  color: var(--md-typeset-a-color);
+  pointer-events: none;
+}
+
+.md-typeset .study-paths + h2 + p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  align-items: center;
+  line-height: 1.8;
 }
 
 .study-paths ol li::before {
@@ -195,8 +221,11 @@
   .first-reading {
     background-position: center bottom;
     background-size: auto 9.5rem;
-    padding: .6rem 0 10.7rem;
+    padding: 1.3rem 1.15rem 10.7rem;
+    background-position: center bottom .75rem;
   }
+  .first-reading > p:last-child { gap: .45rem 1rem; }
+  .first-reading > p:last-child a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
 @media print {
