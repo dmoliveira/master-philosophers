@@ -1,44 +1,30 @@
-# Media Watchlists by Level 🎥
+# Video and audio by level
 
-Use this page when you want context and motivation between reading sessions.
+Pick one episode for the week. Pause when the speaker makes a claim you could
+disagree with. Write it in your own words before hearing the rest of the case.
 
-## How to Use
+## Beginner watchlist
 
-- Pick one item per week, not many.
-- Pair each watch/listen with one note in your review file.
-- Prefer content that cites sources and names arguments clearly.
+- [Crash Course Philosophy](https://www.youtube.com/playlist?list=PL8dPuuaLjXtNgK6MZucdYldNkMybYIHKR) — short introductions that give you the vocabulary for a new topic.
+- [BBC In Our Time: Philosophy](https://www.bbc.co.uk/programmes/p01f0vzr) — listen for a point where the scholars disagree about a thinker.
 
-## Beginner Watchlist (Accessible)
+## Intermediate watchlist
 
-- Crash Course Philosophy playlist
-  - Link: [YouTube playlist](https://www.youtube.com/playlist?list=PL8dPuuaLjXtNgK6MZucdYldNkMybYIHKR)
-  - Why: short episodes, strong structure, good for first exposure
-- BBC In Our Time: Philosophy archive
-  - Link: [bbc.co.uk/programmes/p01f0vzr](https://www.bbc.co.uk/programmes/p01f0vzr)
-  - Why: high-quality discussion with scholars, broad topic range
+- [Wireless Philosophy](https://www.youtube.com/@WirelessPhilosophy) — pause a concept explanation and reconstruct the argument.
+- [Death, with Shelly Kagan](https://oyc.yale.edu/death/phil-176) — follow a full Yale course on personal identity, mortality and the value of life.
 
-## Intermediate Watchlist (Conceptual Depth)
+## Advanced watchlist
 
-- Wireless Philosophy channel
-  - Link: [YouTube @WirelessPhilosophy](https://www.youtube.com/@WirelessPhilosophy)
-  - Why: concept-level breakdowns with argument focus
-- Open Yale Courses (Death - Shelly Kagan)
-  - Link: [oyc.yale.edu/death/phil-176](https://oyc.yale.edu/death/phil-176)
-  - Why: full lecture sequence and clear philosophical method
+- [Philosophy Tube](https://www.youtube.com/@PhilosophyTube) — compare an interpretation of a social question with a primary text.
+- [Open Culture philosophy courses](https://www.openculture.com/philosophy_free_courses) — find two lecturers on the same thinker and compare their starting assumptions.
 
-## Advanced Watchlist (Critical Comparison)
+## Weekly reflection prompt
 
-- Philosophy Tube (selected concept episodes)
-  - Link: [YouTube @PhilosophyTube](https://www.youtube.com/@PhilosophyTube)
-  - Why: interpretive framing and cultural critique perspective
-- Open Culture philosophy course lists
-  - Link: [Open Culture philosophy courses](https://www.openculture.com/philosophy_free_courses)
-  - Why: broad university-level catalog for deep dives
+Save three lines in your [reading notes](../reviews/core-book-reviews.md#personal-review-prompt-template):
 
-## Weekly Reflection Prompt
+1. What does the speaker want you to believe?
+2. What is the strongest reason they give?
+3. What objection or question would you put to them?
 
-After each watch/listen, write these 3 lines:
-
-1. Main claim presented
-2. Strongest supporting reason
-3. One objection or open question
+**Next:** take a [discussion prompt](discussion-prompt-bank.md) to a study
+group or [choose a different study route](navigation-map.md).

@@ -23,7 +23,6 @@ to improve next.
 
 ## Suggested next improvements
 
-- Add one themed path per month (for example: justice, gender, postcolonial,
-  technology ethics).
+- Use [four weeks on justice](justice.md) as a model for a guided path on gender, postcolonial thought or technology ethics.
 - Add a lightweight monthly pricing refresh log entry with date and source.
 - Add a "new this month" box on `docs/index.md` to surface fresh additions.

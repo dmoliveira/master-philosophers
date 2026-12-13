@@ -1,35 +1,30 @@
-# Week Zero Kickoff (Beginner Onboarding) 🌱
+# Plan your first week
 
-Use this plan before your first full week of study.
+Allow 45 minutes. By the end you’ll have a passage, a question and a time to
+come back to both. If you only have 15 minutes, try the
+[first lesson](../how-to-use-this-site.md) on its own.
 
-## Outcome in 45 Minutes
+## Pick one question · 10 minutes
 
-By the end of this kickoff, you will have:
+Read one profile, then open the short selection beside it. Each is free to read.
 
-- One philosopher to start with
-- One book/edition selected
-- One weekly checklist ready
-- One short reflection template ready
+- **What can I control?** [Epictetus](../authors.md#epictetus) · [*Enchiridion* §1](https://classics.mit.edu/Epictetus/epicench.html#10). Why is reputation on his list?
+- **What makes a good friend?** [Confucius](../authors.md#confucius) · [*Analects* 1.4](https://www.gutenberg.org/cache/epub/3330/pg3330-images.html#id00009). What does Zengzi (Tsang in this translation) ask himself every day?
+- **Why be fair?** [Plato](../authors.md#plato) · [*Republic* II](https://www.gutenberg.org/cache/epub/1497/pg1497-images.html#link2H_4_0005). Find the ring of Gyges. Would you act differently if no one could see you?
 
-## 5-Step Kickoff
+## Read and make a note · 20 minutes
 
-1. Read one profile in `docs/authors.md` (10 min).
-2. Pick one accessible text in `docs/books.md` (10 min).
-3. Copy the block in `docs/templates/weekly-study-checklist.md` (5 min).
-4. Open `docs/cheatsheets/argument-analysis-cheat-sheet.md` (10 min).
-5. Write your first 5-line reflection in `docs/reviews/core-book-reviews.md` (10 min).
+1. Read the passage once without stopping. On the second pass, circle one surprising word.
+2. Write what you think the speaker is claiming. Find one line that supports your reading.
+3. Think of a case that would make you doubt the claim. Use the [argument sheet](../cheatsheets/argument-analysis-cheat-sheet.md) if you get stuck.
+4. Save your answer in your own notebook, with the translator’s name and section number so you can find it again.
 
-## Starter Routes
+## Set up the next session · 15 minutes
 
-- Ethics route: Confucius -> Epictetus -> Marcus Aurelius
-- Logic route: Aristotle -> Frege -> Russell
-- Politics route: Plato -> Hobbes -> Rousseau -> Mill
-- Critique route: Hume -> Marx -> Nietzsche
+Copy the [weekly checklist](../templates/weekly-study-checklist.md). Choose one
+short section and put two reading times in your calendar. Use the second slot
+to answer your objection before moving on.
 
-## First-Week Rule
-
-Keep it small and consistent:
-
-- Read 20-30 pages per session
-- Write one argument map per week
-- End each week with one reflection paragraph
+**Next:** [Choose a four-week topic](progression-paths.md) or a
+[six- or twelve-month plan](study-plans.md). The [book guide](../books.md)
+can help when you want a longer edition.

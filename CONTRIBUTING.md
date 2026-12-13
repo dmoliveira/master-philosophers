@@ -21,13 +21,21 @@ Thanks for helping improve this philosophy learning repo.
 - Use plain, friendly English and short bullets.
 - Add dates for any price snapshot.
 - Mark uncertain values explicitly as estimates.
-- If a section gets too large, split into a new markdown file and link it.
+- If a section gets too large, split it into a new Markdown file and link it.
+- Link to other pages using relative `.md` paths. MkDocs turns them into site URLs.
+- For a guided reading, name the work, section and translator where relevant. Include a prompt someone can try before seeing the example.
 
 ## Pricing Update Rules 💸
 
 - Prefer AU sellers first.
 - When adding imported options, include total landed estimate.
 - Use explicit conversion assumptions (for example: `1 USD ~= 1.58 AUD`).
+
+## Preview and validate
+
+Use `make docs-serve` to preview with live reload. Run `make docs-check` and
+`make docs-site-check` before opening a pull request. See the [Pages guide](docs/plan/github-pages-site-map.md)
+for prerequisites, navigation and deployment.
 
 ## Pull Request Checklist ✅
 

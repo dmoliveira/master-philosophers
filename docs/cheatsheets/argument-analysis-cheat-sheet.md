@@ -1,4 +1,4 @@
-# Argument Analysis Cheat Sheet 🧩
+# Argument Analysis Cheat Sheet
 
 Use this quick sheet while reading any philosopher.
 
@@ -46,4 +46,6 @@ My verdict (1-2 lines):
 - Pick one paragraph from your current text.
 - Write the claim + two premises.
 - Write one objection + one reply.
-- Save in `docs/reviews/core-book-reviews.md`.
+- Save a [short review](../reviews/core-book-reviews.md#personal-review-prompt-template) in your own notes.
+
+**Next:** try the [worked example in Logic Drills](logic-drills.md) or go deeper with the [objection and reply worksheet](../templates/objection-reply-lab.md).

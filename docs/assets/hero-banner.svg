@@ -1,41 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Master Philosophers Hero Banner</title>
-  <desc id="desc">Decorative banner for the reading project.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 384" role="img" aria-labelledby="title desc">
+  <title id="title">The reading portico</title>
+  <desc id="desc">A sailboat crosses a sunlit bay, seen through an arch framed by cypresses and an Ionic column.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a" />
-      <stop offset="50%" stop-color="#1d4ed8" />
-      <stop offset="100%" stop-color="#0ea5e9" />
-    </linearGradient>
-    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08" />
-    </linearGradient>
+    <clipPath id="view">
+      <path d="M62 353V221a208 208 0 0 1 416 0v132Z"/>
+    </clipPath>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M-1 1 1-1M0 5 5 0M4 6 6 4" stroke="#153f3b" stroke-width=".8"/>
+    </pattern>
+    <pattern id="water" width="94" height="16" patternUnits="userSpaceOnUse">
+      <path d="M3 2h24m4 0h9m14 1h27M18 9h12m4 0h36m8 2h10" fill="none" stroke="#f6e8c8" stroke-width="1.4"/>
+    </pattern>
+    <g id="cypress">
+      <path d="M0 0v-35" stroke="#123733" stroke-width="6"/>
+      <path d="M0-10C-23-13-19-54-16-89l4 5c-2-29 4-72 12-92 4 14 9 41 9 62l3-4c5 21 5 54 4 64l3-5C22-33 17-12 0-10Z" fill="#163f3a"/>
+      <path d="M0-161C-2-134-6-107-3-84l-5-8c1 19 4 47 3 68-10-18-10-44-8-50l5 7c-3-35 1-64 8-94Z" fill="#477165"/>
+    </g>
+    <g id="volute" fill="#f7e9c9" stroke="#143e3b" stroke-width="2.4">
+      <circle r="18"/>
+      <path d="M-17-6C-11-24 17-15 14 2 11 19-12 16-12 1-12-10 4-14 8-3 11 6 0 11-4 5-6 1-4-3 1-2" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="flute">
+      <path d="M0 0Q5-12 10 0v196H0Z" fill="#d5c39c" stroke="#28534b" stroke-width="1.3"/>
+      <path d="M1 196V0Q5-10 10 0Q5-2 5 4v192Z" fill="#507163"/>
+    </g>
   </defs>
-
-  <rect width="1200" height="360" fill="url(#bg)" />
-
-  <circle cx="108" cy="72" r="64" fill="#ffffff" fill-opacity="0.09" />
-  <circle cx="1044" cy="292" r="90" fill="#ffffff" fill-opacity="0.08" />
-  <circle cx="976" cy="84" r="48" fill="#ffffff" fill-opacity="0.1" />
-
-  <rect x="76" y="64" width="1048" height="232" rx="20" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.3" />
-
-  <g fill="#ffffff" transform="translate(112,120)">
-    <rect x="0" y="16" width="16" height="118" rx="3" />
-    <rect x="22" y="4" width="20" height="130" rx="3" />
-    <rect x="48" y="22" width="17" height="112" rx="3" />
-    <rect x="71" y="10" width="14" height="124" rx="3" />
-    <rect x="90" y="28" width="18" height="106" rx="3" />
+  <g clip-path="url(#view)">
+    <path fill="#f5e8c9" d="M0 0h540v360H0z"/>
+    <circle cx="212" cy="154" r="82" fill="none" stroke="#c88957" stroke-dasharray="1 4" stroke-width="2"/>
+    <circle cx="212" cy="154" r="66" fill="#d9794c"/>
+    <g fill="none" stroke="#fff7de" stroke-width="3" stroke-linecap="round">
+      <path d="M100 145h79m7 0h18m-87 8h47m108 25h69m-102 8h58m-66 9h71"/>
+    </g>
+    <path d="M284 88q12-4 19 6 3-11 15-12m-3 31q10-3 16 5 3-10 13-10m-80 8q8-3 14 5 2-8 12-9" fill="none" stroke="#163f3a" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="m55 193 60 6 26 13 39-8 50 14 42-6 46-19 15 2 36-23 128-33v111H55Z" fill="#b2b495"/>
+    <path d="m56 193 64 6 35 14 30 3 40 15 38 7H56Zm170 41 54-18 35-3 25-13 13-1 47-27 92-6v80H217Z" fill="#72978a"/>
+    <path d="M55 237h429v134H55z" fill="#68a097"/>
+    <path d="M55 237h429v134H55z" fill="url(#water)"/>
+    <path d="M286 242q39-8 64-27l17-1 60-34h59v72l-165-5Zm-237-43 84 9 35 17 12 10 33 10-164 6Z" fill="#36675f"/>
+    <path d="M48 227q79-5 86 14l31 7 7 12 24 4-148 5ZM480 204l-84 21-32 24-19 4-14 9 149-1Z" fill="#184943"/>
+    <g stroke="#f6dc9e" fill="none" stroke-width="3" stroke-linecap="round">
+      <path d="M203 245h25m-36 7h46m-38 7h33m-54 7h65m-40 6h27m-49 9h62m-54 8h35m-55 10h90m-69 7h55m-81 9h76m-59 11h77"/>
+    </g>
+    <path d="M261 290h50l-9 7h-33Z" fill="#163f3a"/>
+    <path d="M284 289v-44" stroke="#173e3a" stroke-width="2.3"/>
+    <path d="m281 251-19 34h19Zm6 2v32h20Q295 275 287 253Z" fill="#fff7df"/>
+    <path d="M258 301h48m-39 5h21" stroke="#36675f" stroke-width="2"/>
+    <path d="M39 282q54-7 93 13l41 9 28 27 57 25H39Zm480-2-97 1-44 15-17 20-41 10-34 32h233Z" fill="#37695f"/>
   </g>
-
-  <text x="240" y="152" fill="#ffffff" font-family="Georgia, serif" font-size="52" font-weight="700">
-    Master Philosophers
-  </text>
-  <text x="240" y="202" fill="#e0f2fe" font-family="Trebuchet MS, sans-serif" font-size="26">
-    Learn to think with clarity through history's great minds.
-  </text>
-  <text x="240" y="240" fill="#dbeafe" font-family="Trebuchet MS, sans-serif" font-size="20">
-    Reading plans • Guided notes • Practical weekly study flow
-  </text>
+  <path d="M62 353V221a208 208 0 0 1 416 0v132M54 220a216 216 0 0 1 432 0" fill="none" stroke="#38685f" stroke-width="2"/>
+  <use href="#cypress" transform="translate(76 338) scale(1.35)"/>
+  <use href="#cypress" transform="translate(123 336) scale(1.04)"/>
+  <use href="#cypress" transform="translate(155 343) scale(.64)"/>
+  <path d="M23 355q12-32 41-32 38-27 67 1 47-11 64 14l44 17Zm263 0 43-21q22-26 47-13 14-18 52-14l61 48Z" fill="#153e39"/>
+  <path d="M41 348q25-28 66-26m-10 23q22-17 58-13m-15 16q21-12 39-5m145 2 52-22m-27 22 32-13" fill="none" stroke="#719887" stroke-width="2"/>
+  <g stroke="#153f3b" stroke-width="2.4" fill="#f7e9c9" stroke-linejoin="round">
+    <path d="M389 141h76l4 197h-84Z"/>
+    <path fill="url(#hatch)" d="M430 142h35l4 195h-39Z"/>
+    <use href="#flute" x="392" y="146"/>
+    <use href="#flute" x="408" y="146"/>
+    <use href="#flute" x="424" y="146"/>
+    <use href="#flute" x="440" y="146"/>
+    <path d="M457 141h8l4 194h-10Z" fill="#2f574d"/>
+    <path d="M373 101h108l-18 31h-72Z"/>
+    <path d="M380 110h97l-9 12h-81Z" fill="url(#hatch)"/>
+    <path d="M384 130h86v9h-86Z"/>
+    <use href="#volute" transform="translate(382 118)"/>
+    <use href="#volute" transform="translate(472 118) scale(-1 1)"/>
+    <path d="M365 94h124v9H365zM358 84h138v10H358z"/>
+    <path d="M365 95h124v7H365z" fill="url(#hatch)"/>
+    <path d="M383 333h88q6 0 6 8H377q0-8 6-8ZM373 341h108v6H373zM367 347h120v9H367z"/>
+    <path d="M24 355h492v8H24zM37 363h466v7H37z"/>
+    <path d="M37 363h466v7H37z" fill="url(#hatch)"/>
+  </g>
 </svg>

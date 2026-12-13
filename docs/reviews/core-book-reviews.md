@@ -1,13 +1,11 @@
-# Core Book Reviews (Quick Notes) 📝
+# Core Book Reviews (Quick Notes)
 
-These short notes help you choose good editions fast and start reading with
-clear expectations.
+Use these notes to choose a text by topic and difficulty. See the [book guide](../books.md) for free samples and Australian editions.
 
-## How to Use This Page 👇
+## How to Use This Page
 
-- Read the 3 lines for each title before buying.
-- Use the "Best for" signal to choose your first edition.
-- Add your own notes under each entry as you finish a text.
+- Check “Best for” against your study goal.
+- Copy the [review prompt](#personal-review-prompt-template) into your own notes when you finish a selection.
 
 ## Suggested Starter Sequence
 
@@ -17,171 +15,171 @@ clear expectations.
 
 This order balances difficulty and gives quick momentum.
 
-## Reviews 📚
+## Reviews
 
-### Plato - Republic
+### Plato: Republic
 - Why read: Best single doorway into justice, education, and political design.
 - Difficulty: Medium to high.
 - Best for: First serious classical philosophy text.
 
-### Aristotle - Nicomachean Ethics
+### Aristotle: Nicomachean Ethics
 - Why read: Practical and structured map of virtue and flourishing.
 - Difficulty: Medium.
 - Best for: Building ethical vocabulary and argument habits.
 
-### Confucius - Analects
+### Confucius: Analects
 - Why read: Short aphoristic form that rewards slow rereading.
 - Difficulty: Medium (conceptual, not technical).
 - Best for: Ethics of role, relationship, and self-cultivation.
 
-### Epicurus - Principal Doctrines and Letter to Menoeceus
+### Epicurus: Principal Doctrines and Letter to Menoeceus
 - Why read: Minimal but high-impact statements on fear, desire, and calm.
 - Difficulty: Low.
 - Best for: Immediate practical ethics routines.
 
-### Epictetus - Enchiridion / Discourses
+### Epictetus: Enchiridion / Discourses
 - Why read: Direct training manual for agency and judgment.
 - Difficulty: Low to medium.
 - Best for: Habitual reframing and self-discipline.
 
-### Marcus Aurelius - Meditations
+### Marcus Aurelius: Meditations
 - Why read: Daily-practice philosophy in compact reflections.
 - Difficulty: Low to medium.
 - Best for: Habit building and resilience practice.
 
-### Plotinus - Enneads
+### Plotinus: Enneads
 - Why read: Ambitious metaphysical architecture with spiritual depth.
 - Difficulty: Very high.
 - Best for: Advanced metaphysics and contemplative traditions.
 
-### Augustine - Confessions
+### Augustine: Confessions
 - Why read: Powerful treatment of memory, will, desire, and time.
 - Difficulty: Medium.
 - Best for: Philosophy of self and inner life.
 
-### Avicenna - Book of Healing (selections)
+### Avicenna: Book of Healing (selections)
 - Why read: Essential bridge between Aristotelian and later scholastic metaphysics.
 - Difficulty: High.
 - Best for: Essence/existence and necessity analysis.
 
-### Maimonides - Guide for the Perplexed
+### Maimonides: Guide for the Perplexed
 - Why read: Rich model of religion/philosophy reconciliation.
 - Difficulty: High.
 - Best for: Interpretation theory and theological language precision.
 
-### Aquinas - Summa Theologiae (selected questions)
+### Aquinas: Summa Theologiae (selected questions)
 - Why read: Highly structured argument method with objections and replies.
 - Difficulty: High.
 - Best for: Formal argument architecture and natural law reasoning.
 
-### Descartes - Meditations
+### Descartes: Meditations
 - Why read: Modern epistemology baseline; still clear and sharp.
 - Difficulty: Medium.
 - Best for: Learning argument reconstruction and objection/reply format.
 
-### Hobbes - Leviathan
+### Hobbes: Leviathan
 - Why read: Hard-headed account of political order and legitimacy.
 - Difficulty: Medium.
 - Best for: State power and social contract debates.
 
-### Spinoza - Ethics
+### Spinoza: Ethics
 - Why read: Rigorous geometric style with deep payoffs.
 - Difficulty: High.
 - Best for: Readers ready for structural, theorem-like reasoning.
 
-### Locke - Essay Concerning Human Understanding
+### Locke: Essay Concerning Human Understanding
 - Why read: Core empiricist project on mind and knowledge.
 - Difficulty: High (long and layered).
 - Best for: Epistemology foundations and concept analysis.
 
-### Hume - Enquiry Concerning Human Understanding
+### Hume: Enquiry Concerning Human Understanding
 - Why read: Concise skeptical challenge to causation and certainty.
 - Difficulty: Medium.
 - Best for: Fast route to modern philosophical skepticism.
 
-### Rousseau - Social Contract
+### Rousseau: Social Contract
 - Why read: Foundational text on political freedom and legitimacy.
 - Difficulty: Medium.
 - Best for: Democratic theory and civic agency.
 
-### Kant - Groundwork of the Metaphysics of Morals
+### Kant: Groundwork of the Metaphysics of Morals
 - Why read: Compact core of Kantian ethics.
 - Difficulty: High (dense abstraction).
 - Best for: Serious moral philosophy training.
 
-### Hegel - Phenomenology of Spirit
+### Hegel: Phenomenology of Spirit
 - Why read: Monumental account of consciousness and history.
 - Difficulty: Very high.
 - Best for: Advanced reading groups and guided study.
 
-### Kierkegaard - Fear and Trembling
+### Kierkegaard: Fear and Trembling
 - Why read: Sharp existential and ethical tension in compact form.
 - Difficulty: Medium.
 - Best for: Existential choice, faith, and paradox debates.
 
-### Mill - On Liberty
+### Mill: On Liberty
 - Why read: Essential defense of free speech and individuality.
 - Difficulty: Low to medium.
 - Best for: Policy and civic argumentation.
 
-### Marx - Communist Manifesto
+### Marx: Communist Manifesto
 - Why read: Short, high-impact political-economic diagnosis.
 - Difficulty: Low.
 - Best for: Entry point before *Capital*.
 
-### Nietzsche - Beyond Good and Evil
+### Nietzsche: Beyond Good and Evil
 - Why read: High-energy critique of inherited morality.
 - Difficulty: Medium.
 - Best for: Value genealogy and modern critique work.
 
-### Frege - Begriffsschrift / On Sense and Reference
+### Frege: Begriffsschrift / On Sense and Reference
 - Why read: Technical birth point for modern logic and semantics.
 - Difficulty: High (especially if symbolic logic is new).
 - Best for: Analytic precision and language structure.
 
-### Russell - The Problems of Philosophy
+### Russell: The Problems of Philosophy
 - Why read: Clean, accessible analytic method introduction.
 - Difficulty: Low to medium.
 - Best for: Transition into analytic philosophy.
 
-### Wittgenstein - Philosophical Investigations
+### Wittgenstein: Philosophical Investigations
 - Why read: Reorients philosophy around language use.
 - Difficulty: High.
 - Best for: Advanced discussions on meaning and method.
 
-### Arendt - The Human Condition
+### Arendt: The Human Condition
 - Why read: Sharp account of labor, work, and action in modern civic life.
 - Difficulty: Medium to high.
 - Best for: Political responsibility, citizenship, and institutional judgment.
 
-### Beauvoir - The Ethics of Ambiguity
+### Beauvoir: The Ethics of Ambiguity
 - Why read: Clear existential ethics that connects freedom to responsibility.
 - Difficulty: Medium.
 - Best for: Feminist philosophy entry and existential moral reasoning.
 
-### Fanon - Black Skin, White Masks
+### Fanon: Black Skin, White Masks
 - Why read: Powerful diagnosis of colonial psychology and racial identity.
 - Difficulty: Medium to high.
 - Best for: Postcolonial thought and social critique.
 
-### Rawls - A Theory of Justice
+### Rawls: A Theory of Justice
 - Why read: Landmark framework for fairness in social institutions.
 - Difficulty: High.
 - Best for: Normative political theory and policy ethics.
 
-### Foucault - Discipline and Punish
+### Foucault: Discipline and Punish
 - Why read: Influential genealogy of punishment, discipline, and surveillance.
 - Difficulty: Medium to high.
 - Best for: Institutional power analysis across law, education, and medicine.
 
-### Nussbaum - Creating Capabilities
+### Nussbaum: Creating Capabilities
 - Why read: Practical justice framework focused on real human opportunities.
 - Difficulty: Medium.
 - Best for: Development ethics, public policy, and applied philosophy.
 
-## Personal Review Prompt Template ✍️
+## Personal Review Prompt Template
 
-Use this block under any title:
+Copy this block into your notebook for each title:
 
 ```text
 Edition used:
@@ -194,5 +192,5 @@ Re-read priority (Low/Med/High):
 
 For discussion or assessment practice, also use:
 
-- `docs/resources/discussion-prompt-bank.md`
-- `docs/templates/exam-response-template.md`
+- [Discussion and exam prompts](../resources/discussion-prompt-bank.md)
+- [Exam response template](../templates/exam-response-template.md)

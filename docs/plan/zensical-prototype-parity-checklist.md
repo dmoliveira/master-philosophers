@@ -8,16 +8,16 @@ Zensical.
 ## 1) Navigation parity
 
 - [ ] Top-level nav sections match current site structure.
-- [ ] `Home`, `How to Use This Site`, `Start Here`, and `Study Paths` are present.
-- [ ] `Resources`, `Cheatsheets`, `Templates`, `Timeline`, and `Contributing` are present.
-- [ ] Releases section is present and links to the current version notes.
+- [ ] `Home`, `Start here`, `Study paths`, `Library`, `Practice` and `Project` are present.
+- [ ] The first lesson, library resources, worksheets and prototype archive are reachable.
+- [ ] Project links to the latest release notes.
 
 ## 2) Route and link parity
 
 - [ ] All README-linked docs pages resolve in the prototype build.
 - [ ] No broken internal links in build output.
 - [ ] No missing asset links (hero, timeline, timeline gallery images).
-- [ ] Auto footer links resolve for mapped pages.
+- [ ] Next-step links work without JavaScript, including from nested pages.
 
 ## 3) Content rendering parity
 

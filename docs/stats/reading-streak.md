@@ -1,8 +1,17 @@
-# Reading Streak Tracker 🔥
+# Reading Streak Tracker
 
-Use this page to keep the README streak badge honest and useful.
+Keep a personal log alongside your [weekly checklist](../templates/weekly-study-checklist.md).
+This page is a static example. Copy a row for each week you study and add one
+question to take into your next session.
 
-## How to Update
+```text
+Week ending:           Consecutive weeks:
+Passage read:
+One idea I can explain now:
+Next question:
+```
+
+## Update the badge in your own fork
 
 1. Count your current consecutive study weeks.
 2. Run `make streak weeks=<n>` (for example: `make streak weeks=4`).

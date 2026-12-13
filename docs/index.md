@@ -1,36 +1,48 @@
-# Master Philosophers
+---
+description: Start with a 15-minute reading of Epictetus, explore 32 philosophers or follow a guided reading plan. Free lessons and printable worksheets.
+hide:
+  - navigation
+  - toc
+---
 
-Welcome to the public study site for the Master Philosophers project.
+<!-- markdownlint-disable-next-line MD041 -->
+<div class="first-reading" markdown="1">
 
-## Project freshness
+First reading · Epictetus
+
+# What can you control?
+
+You’ve apologised to a friend. They haven’t replied. Read three sentences from
+Epictetus and decide what you still owe them.
+
+[Start the 15-minute lesson](how-to-use-this-site.md){ .md-button .md-button--primary }
+[Browse 32 thinkers](authors.md)
+
+</div>
+
+<div class="study-paths" markdown="1">
+
+## Choose a path
+
+1. [Follow a reading plan](plan/study-plans.md)
+   Work through the classics in six or twelve months, with a writing task each month.
+2. [Explore justice](plan/justice.md)
+   Who gets the last study room? Test a rule with Plato, Rawls and Nussbaum.
+3. [Practise an argument](cheatsheets/logic-drills.md)
+   Find the hidden assumption in a claim, then try to prove it wrong.
+
+</div>
+
+## Study tools
+
+[Book guide](books.md) · [Timeline gallery](resources/timeline-gallery.md) ·
+[Video and audio](resources/media-watchlists.md) · [Weekly checklist](templates/weekly-study-checklist.md) ·
+[Printable sheets](template-library.md) · [All study routes](resources/navigation-map.md)
+
+---
+
+The study guides are free. [Support the project](support-the-project.md) or
+[donate via Stripe](https://buy.stripe.com/8x200i8bSgVe3Vl3g8bfO00){ data-support-location="home-fast-routes" }.
 
 [![Last updated](https://img.shields.io/github/last-commit/dmoliveira/master-philosophers/main?label=last%20updated)](https://github.com/dmoliveira/master-philosophers/commits/main)
 [![Latest release](https://img.shields.io/github/v/release/dmoliveira/master-philosophers?display_name=tag&label=latest%20release)](https://github.com/dmoliveira/master-philosophers/releases)
-
-## Start in 15 minutes
-
-1. Read one thinker in `Authors Map`.
-2. Pick one book in `Book Guide`.
-3. Use one block from `Weekly Study Checklist`.
-4. Write one reflection in `Core Book Reviews`.
-
-Need a guided orientation first? Open `How to Use This Site`.
-
-## Fast routes
-
-- New learner: `Week Zero Kickoff`
-- Site orientation: `How to Use This Site`
-- Weekly cadence: `Study Plans`
-- Better argument skills: `Logic Drills`
-- Media-first learning: `Media Watchlists`
-- Choose your path: `Navigation Map`
-- Support ongoing updates: `Support the Project`
-- Support this mission: [Donate via Stripe](https://buy.stripe.com/8x200i8bSgVe3Vl3g8bfO00){ data-support-location="home-fast-routes" }
-
-## What you can browse here
-
-- Structured study paths for 6 and 12 months
-- Curated resources and media tracks
-- Printable cheatsheets and templates
-- Timeline visuals across major periods
-- Contemporary philosopher coverage and modern reading shelf

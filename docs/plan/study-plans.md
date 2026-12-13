@@ -1,15 +1,22 @@
-# Study Plans (6 and 12 Months) 🗓️
+# Reading plans for six or twelve months
 
-This page keeps your reading practical and steady.
-Pair it with `docs/books.md` and `docs/templates/weekly-study-checklist.md`.
+Both tracks use **selected passages**. When a month covers several authors,
+choose one question and read a section from each that speaks to it. Use the
+[book guide](../books.md) to find an edition and copy the [weekly checklist](../templates/weekly-study-checklist.md)
+into your notes.
 
-## Choose Your Track in 30 Seconds
+## Choose your track in 30 seconds
 
-- Pick `6-Month Intensive` if you can commit 8-10 hours per week.
-- Pick `12-Month Deep` if you prefer 5-7 hours per week and slower depth.
-- If unsure, start with 12-month for 4 weeks, then re-evaluate.
+- **8–10 hours a week:** [six-month intensive](#6-month-intensive-track). Write a short comparison or essay each month.
+- **5–7 hours a week:** [twelve-month deep reading](#12-month-deep-track). Allow time for rereading and a longer quarterly essay.
+- **One short session a week:** try [four weeks on justice](justice.md) before committing to a longer plan.
 
-## 6-Month Intensive Track ⚡
+## Your first two sessions
+
+1. Read [Plato, *Republic* II](https://www.gutenberg.org/cache/epub/1497/pg1497-images.html#link2H_4_0005), 359c–360d. Find the story of Gyges. Why might someone behave differently when no one is watching?
+2. Read Aristotle, [*Nicomachean Ethics* II.1](https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html), on how we acquire virtues. Could practising fair actions change what someone would do in secret? Save your answer for the first [comparison note](../cheatsheets/thinker-comparison-sheet.md).
+
+## 6-Month Intensive Track
 
 Target pace: 8-10 hours/week.
 
@@ -37,7 +44,7 @@ Target pace: 8-10 hours/week.
 - Kierkegaard, Mill, Marx, Nietzsche, Frege, Russell, Wittgenstein.
 - Output: final synthesis paper (6-10 pages).
 
-## 12-Month Deep Track 🌱
+## 12-Month Deep Track
 
 Target pace: 5-7 hours/week.
 
@@ -57,16 +64,16 @@ Target pace: 5-7 hours/week.
 - Kant, Hegel, Kierkegaard, Mill, Marx, Nietzsche, Frege, Russell, Wittgenstein.
 - Goal: modern critique plus analytic method.
 
-## Monthly Rhythm (Both Tracks) 🔄
+## Monthly Rhythm (Both Tracks)
 
 - Week 1: Primary text focus and annotation.
 - Week 2: Secondary guide and terminology consolidation.
 - Week 3: Write one argument reconstruction.
-- Week 4: Discussion, review, and spaced repetition.
+- Week 4: Answer a [discussion prompt](../resources/discussion-prompt-bank.md) and revisit last month’s notes.
 
-## Deliverable Checklist ✅
+## Deliverable Checklist
 
-- 1 argument map per philosopher (minimum concise format).
+- 1 [argument map](../cheatsheets/argument-analysis-cheat-sheet.md#fast-argument-template) per philosopher.
 - 1 monthly comparison note.
 - 1 quarterly synthesis (3-5 pages).
 - 1 final capstone essay.
@@ -76,3 +83,6 @@ Target pace: 5-7 hours/week.
 - Do not restart from zero.
 - Keep one thinker active and reduce weekly page targets.
 - Resume full pace after two consistent weeks.
+
+**Next:** [Choose your next topic](progression-paths.md) or record a
+[weekly check-in](../stats/reading-streak.md).

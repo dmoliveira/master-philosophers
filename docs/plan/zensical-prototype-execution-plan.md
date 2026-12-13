@@ -27,7 +27,7 @@ Preview workflow scaffold: `.github/workflows/zensical-preview.yml`.
 - [ ] Port core pages first: Home, How to Use This Site, Authors, Books,
       Study Plans, Progression Paths.
 - [ ] Port high-traffic resources and template pages.
-- [ ] Recreate automatic next-step navigation behavior.
+- [ ] Check the in-page next steps and related reading links.
 - [ ] Validate timeline/media assets load correctly.
 
 ## Validation gates

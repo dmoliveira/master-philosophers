@@ -1,4 +1,4 @@
-# Discussion and Exam Prompt Bank 🗣️
+# Discussion and Exam Prompt Bank
 
 Use these prompts for self-study, study groups, or written practice.
 
@@ -24,6 +24,12 @@ Use these prompts for self-study, study groups, or written practice.
 3. Does political legitimacy depend more on consent (Locke) or material conditions (Marx)?
 4. Can a single framework combine Stoic resilience and democratic critique?
 
+## A case for discussion
+
+A library offers everyone the same booking website. By the time shift workers
+can log in, all the rooms are booked. Is equal access to the website enough?
+Use [Rawls and Nussbaum](../plan/justice.md) to argue for two different rules.
+
 ## Fast Group Format (30 Minutes)
 
 - 5 min: prompt selection
@@ -37,3 +43,7 @@ Use these prompts for self-study, study groups, or written practice.
 - Textual support (/5)
 - Objection handling (/5)
 - Clarity and structure (/5)
+
+**Next:** record your verdict with a [review prompt](../reviews/core-book-reviews.md#personal-review-prompt-template),
+try a [logic drill](../cheatsheets/logic-drills.md) or draft a
+[timed answer](../templates/exam-response-template.md).

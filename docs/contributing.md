@@ -1,23 +1,17 @@
 # Contributing
 
-Thanks for helping improve this philosophy learning hub.
+Found a confusing passage, a broken reading link or an out-of-date price?
+[Open an issue](https://github.com/dmoliveira/master-philosophers/issues/new)
+with the page, the change you suggest and a source if you have one.
 
-- Read the main contribution guide in `CONTRIBUTING.md` at the repository root.
-- Keep docs updates small, focused, and link-safe.
-- Prefer clear, beginner-friendly language.
+## Edit a study guide
 
-## Local validation
+- Follow the [contribution guide](https://github.com/dmoliveira/master-philosophers/blob/main/CONTRIBUTING.md) for style and sources.
+- Check the [edition policy](specs/edition-selection-spec.md) before adding a book. Include the seller, currency and date for every price.
+- See the [content audit](plan/content-quality-audit.md) and [enrichment roadmap](plan/enrichment-roadmap.md) for open topics.
 
-- Run docs lint and link checks: `make docs-check`
-- Run strict site build (pinned MkDocs engine): `make docs-site-check`
+## Preview and publish
 
-## Core references
-
-- Edition policy: `specs/edition-selection-spec.md`
-- Current expansion roadmap: `plan/enrichment-roadmap.md`
-
-## Open the full guide
-
-Use this link for full contributor instructions:
-
-- [Contributing guide on GitHub](https://github.com/dmoliveira/master-philosophers/blob/main/CONTRIBUTING.md)
+Use the [GitHub Pages guide](plan/github-pages-site-map.md) to preview the
+site and run the checks. The [Zensical archive](plan/zensical-migration-readiness-checklist-index.md)
+collects prototype plans, checklists and reporting templates.

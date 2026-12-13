@@ -1,15 +1,16 @@
-# Influential Philosophers Reading Plan 🧭
+# Influential philosophers reading plan
 
-This is a lightweight index so everything stays clean and up to date.
-Use the linked docs below as the single source of truth.
+Start with the [15-minute lesson](docs/how-to-use-this-site.md) or
+[choose a four-week topic](docs/plan/progression-paths.md). For a longer
+survey, follow the order below.
 
-## Start Here 🚀
+## Start here
 
-1. Read `docs/authors.md` for thinker overviews and intellectual shifts.
-2. Pick editions and buying paths in `docs/books.md`.
-3. Follow `docs/plan/study-plans.md` for 6-month or 12-month pacing.
-4. Use `docs/templates/weekly-study-checklist.md` to execute each week.
-5. Capture reflections in `docs/reviews/core-book-reviews.md`.
+1. Meet a thinker in the [profiles](docs/authors.md).
+2. Pick a free text or edition in the [book guide](docs/books.md).
+3. Choose a [six- or twelve-month plan](docs/plan/study-plans.md).
+4. Copy the [weekly checklist](docs/templates/weekly-study-checklist.md).
+5. Write a [short review](docs/reviews/core-book-reviews.md) in your own notes.
 
 ## Recommended Reading Flow 📚
 
@@ -22,8 +23,14 @@ Use the linked docs below as the single source of truth.
 7. Kierkegaard -> Mill -> Marx -> Nietzsche
 8. Frege -> Russell -> Wittgenstein
 
+## After the survey
+
+Follow the [contemporary debates](docs/authors.md#contemporary-global-debates)
+into [four weeks on justice](docs/plan/justice.md), or compare two thinkers
+with the [printable worksheet](docs/cheatsheets/thinker-comparison-sheet.md).
+
 ## Notes 📝
 
 - Keep additions and updates in the modular docs under `docs/`.
-- If this flow changes, update `docs/plan/study-plans.md` first.
+- If this flow changes, update the [study plans](docs/plan/study-plans.md) first.
 - Then mirror the order here.

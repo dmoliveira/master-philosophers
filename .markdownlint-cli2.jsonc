@@ -4,6 +4,7 @@
     "MD013": false,
     "MD022": false,
     "MD032": false,
+    "MD033": { "allowed_elements": ["details", "summary", "div"] },
     "MD060": false
   },
   "globs": [

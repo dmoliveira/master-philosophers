@@ -1,18 +1,18 @@
-# Progression Paths (What to Read Next) 🧭
+# Progression Paths (What to Read Next)
 
 Use this when you are unsure what to read after your current thinker.
 
 ## How to Choose a Path
 
-Pick one primary goal for the next 4 weeks:
+Choose one question for the next four weeks. Read a short selection from each
+work. If a path lists three readings, use the last week to compare them.
 
-- Build foundations
-- Improve ethical judgment
-- Understand political order
-- Study critique and ideology
-- Improve logical precision
-
-Then follow one path below.
+- [Foundations](#path-a-foundations-first): What makes a life good?
+- [Ethics and character](#path-b-ethics-and-character): Which desires should I act on?
+- [State and legitimacy](#path-c-state-and-legitimacy): Why obey a government?
+- [Critique and ideology](#path-d-critique-and-ideology): Where do my beliefs come from?
+- [Logic and language](#path-e-logic-and-language): How do words get their meaning?
+- [Justice](justice.md): Who gets the last study room? A guided case with Plato, Rawls and Nussbaum.
 
 ## Path A: Foundations First
 
@@ -25,7 +25,7 @@ Outcome: You gain common philosophical vocabulary and core framing questions.
 ## Path B: Ethics and Character
 
 1. Epicurus - short letters/doctrines
-2. Epictetus - *Enchiridion*
+2. Epictetus - [*Enchiridion* §1 with a worked example](../how-to-use-this-site.md)
 3. Marcus Aurelius - *Meditations*
 4. Mill - *On Liberty* (ethics in social life)
 
@@ -61,6 +61,10 @@ Outcome: You sharpen argument structure and concept precision.
 
 At the end of each 4-week block:
 
-- Write one comparison note between two thinkers.
+- Write one [comparison note](../cheatsheets/thinker-comparison-sheet.md) between two thinkers.
 - Write one objection to your favorite argument.
-- Decide whether to continue same path or switch.
+- Decide whether to continue on the same path or switch.
+
+**Next:** find a [reference or lecture](../resources/learning-resources.md),
+[watch or listen to a discussion](../resources/media-watchlists.md) or try a
+[group prompt](../resources/discussion-prompt-bank.md).

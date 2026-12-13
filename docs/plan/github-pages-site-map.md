@@ -1,106 +1,69 @@
-# GitHub Pages Site Map Proposal 🌐
+# GitHub Pages guide
 
-This repo is already a strong docs hub. A GitHub Pages site can make it easier
-to browse, search, and share.
+[Master Philosophers](https://dmoliveira.github.io/master-philosophers/) is a
+MkDocs Material site. The [homepage](../index.md) is `docs/index.md`.
+The [repository README](https://github.com/dmoliveira/master-philosophers#readme)
+is the shorter introduction for visitors on GitHub.
 
-## Status
+## Preview a change
 
-- Implemented in repo: `mkdocs.yml`, `docs/index.md`, `docs/contributing.md`, and `.github/workflows/pages.yml`.
-- Implemented in repo: automatic "Next step" and "Related pages" footer links for major docs pages.
-- Implemented in repo: expanded footer coverage across onboarding, resource, and drill pages.
-- Pending: enable Pages in repository settings.
+Install Python 3, [uv](https://docs.astral.sh/uv/), Node.js with npm and Make.
+Run these commands from the repository root. The first run downloads the tools.
 
-## Why enable GitHub Pages
+```sh
+make docs-serve
+```
 
-- One clean public URL for all study content.
-- Better onboarding for new learners than browsing raw repo paths.
-- Easier mobile reading and sharing with classes or study groups.
-- Room to add navigation, search, and category pages without changing content.
+Open the local URL printed by MkDocs. Edit a page, save and check the live
+preview. Stop the server with Ctrl+C before building a clean copy.
 
-## Recommended structure
+```sh
+make docs-check
+make docs-site-check
+```
 
-Use a docs-first site layout with these top-level sections:
+The first command lints Markdown and checks repository links. The second builds
+`site/` with the same MkDocs and Material versions as Pages. Missing navigation
+entries, broken page links and missing heading anchors cause the strict build
+to fail. The build also checks links in the generated HTML under the Pages
+project path, including the navigation, scripts and images. The generated
+directory is ignored by Git.
 
-1. Home
-2. Start Here
-3. Study Paths
-4. Resources
-5. Cheatsheets
-6. Templates
-7. Timeline Gallery
-8. Contributing
+## Where a page belongs
 
-## Content mapping
+The [navigation configuration](https://github.com/dmoliveira/master-philosophers/blob/main/mkdocs.yml)
+sets the desktop tabs and mobile menu. The first page in each section opens
+when a reader selects its tab.
 
-### Home
+- [Start here](../how-to-use-this-site.md): first lesson, first week and routes by goal.
+- [Study paths](study-plans.md): schedules, topic guides and weekly habits.
+- [Library](../authors.md): thinkers, books, timelines and outside resources.
+- [Practice](../cheatsheets/argument-analysis-cheat-sheet.md): drills, prompts and worksheets.
+- [Project](../contributing.md): contributions, support, releases and maintenance.
 
-- `README.md` (hero, quick start, core navigation)
+Add a new page to `nav` and link it from a related page. The exception is the
+[prototype archive](zensical-migration-readiness-checklist-index.md): link new
+prototype documents there. The `not_in_nav` patterns keep them published at
+their own URLs without listing each one in the reader menu. The search hook
+indexes the archive through its index page so a search for “template” finds
+study materials first.
 
-### Start Here
+## Links that work on GitHub and Pages
 
-- `docs/authors.md`
-- `docs/books.md`
-- `docs/plan/week-zero-kickoff.md`
+- Use relative `.md` links, for example `[Book guide](../books.md)` from a page in `docs/plan/`. MkDocs writes the correct directory URL under `/master-philosophers/`.
+- Give a specific next step in the text. Keep it useful when scripts are off.
+- Check deep links after renaming a heading. Prefer simple headings for links used in both GitHub and MkDocs.
+- Keep images in `docs/assets/` and give meaningful images descriptive alternative text.
 
-### Study Paths
+## Publishing
 
-- `docs/plan/study-plans.md`
-- `docs/plan/progression-paths.md`
-- `docs/resources/navigation-map.md`
+In **Settings → Pages**, the source for this project is **GitHub Actions**.
+The [quality checks](https://github.com/dmoliveira/master-philosophers/actions/workflows/docs-links.yml)
+include a strict preview build for documentation pull requests.
+The [Pages workflow](https://github.com/dmoliveira/master-philosophers/actions/workflows/pages.yml)
+builds and deploys on pushes to `main` or a manual run. It uploads `site/` as
+the Pages artifact; no generated files need to be committed.
 
-### Resources
-
-- `docs/resources/learning-resources.md`
-- `docs/resources/media-watchlists.md`
-- `docs/resources/access-alternatives.md`
-- `docs/resources/discussion-prompt-bank.md`
-- `docs/resources/source-freshness-log.md`
-
-### Cheatsheets
-
-- `docs/cheatsheets/argument-analysis-cheat-sheet.md`
-- `docs/cheatsheets/logic-drills.md`
-- `docs/cheatsheets/one-page-study-sheet.md`
-- `docs/cheatsheets/thinker-comparison-sheet.md`
-- `docs/cheatsheets/philosopher-quick-map.md`
-
-### Templates
-
-- `docs/templates/weekly-study-checklist.md`
-- `docs/templates/objection-reply-lab.md`
-- `docs/templates/exam-response-template.md`
-
-### Timeline Gallery
-
-- `docs/resources/timeline-gallery.md`
-- `docs/assets/philosophy-timeline.svg`
-- `docs/assets/timelines/` (period visuals)
-
-### Contributing
-
-- `CONTRIBUTING.md`
-- `docs/specs/edition-selection-spec.md`
-- `docs/plan/enrichment-roadmap.md`
-
-## Linking strategy
-
-- Keep one canonical hub per section (no orphan pages).
-- Add "Next step" links at the end of each page.
-- Add "Related pages" blocks for cross-topic jumps.
-- Keep path names stable and short.
-- Link images through relative paths so they work in both repo and site builds.
-
-## Suggested implementation path
-
-1. Enable GitHub Pages from Actions.
-2. Build with `mkdocs-material` (fast setup, built-in search, clean nav).
-3. Add `mkdocs.yml` nav using the mapping above.
-4. Add a deploy workflow on push to `main`.
-5. Add a README badge linking to the live site.
-
-## Minimal acceptance criteria
-
-- All major docs pages appear in top nav.
-- No dead links in site build.
-- Home page points to "Start Here" and "Study Paths".
-- Mobile layout remains readable.
+After a deploy, follow the [first lesson](../how-to-use-this-site.md) to a
+[thinker profile](../authors.md#epictetus). Check search, the mobile menu,
+light and dark themes, and the [printable sheet](../cheatsheets/one-page-study-sheet.md).

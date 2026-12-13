@@ -1,23 +1,30 @@
-# Weekly Study Checklist Template ✅
+# Weekly Study Checklist Template
 
-Copy this block once per week to stay focused and consistent. 📅
+Copy the block into your own notebook. For a short week, do just the first
+three tasks. For a longer session, pick one extension from the list.
+
+Need an example? Try the [first lesson](../how-to-use-this-site.md), a
+[logic drill](../cheatsheets/logic-drills.md) or the [objection and reply lab](objection-reply-lab.md).
 
 ```text
 Week of:
 Primary thinker:
 Primary text:
 Target pages/sections:
+Reading times:
 
-[ ] Read primary text (session 1)
-[ ] Read primary text (session 2)
+[ ] Read a passage and mark one claim
+[ ] Reread and write one objection
+[ ] End-of-week reflection: What changed?
+
+Optional extensions:
 [ ] Build vocabulary list (10 terms)
 [ ] Write argument map (1 page)
-[ ] Run one logic drill from `docs/cheatsheets/logic-drills.md`
+[ ] Run one logic drill
 [ ] Read one secondary source
 [ ] Write 5-bullet critique
-[ ] Complete one objection-reply lab (`docs/templates/objection-reply-lab.md`)
+[ ] Complete one objection-reply lab
 [ ] Write modern application paragraph
-[ ] End-of-week reflection (What changed?)
 
 Carry-over tasks:
 Next week focus:

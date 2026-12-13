@@ -3,3 +3,4 @@
 *.log
 site/
 .DS_Store
+__pycache__/

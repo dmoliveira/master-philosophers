@@ -1,48 +1,58 @@
-# Books (AU-First Pricing and Links) 📘
+# Book guide
 
-Use this page to find strong editions quickly without overpaying.
-Priority is AU stores first, then imported options when landed cost is better.
+Find an edition in the [full catalogue](#full-author-to-book-catalog) or browse
+the [modern shelf](#modern-and-contemporary-starter-shelf). The prices below
+are a **28 February 2026 snapshot**. Check today’s price and stock with the seller.
 
-## Buying Rules 🛒
+## Read a sample for free
+
+- [Epictetus, *Enchiridion* §1](https://classics.mit.edu/Epictetus/epicench.html#10) — Elizabeth Carter’s translation. Try the [guided lesson](how-to-use-this-site.md) alongside it.
+- [Confucius, *Analects* I](https://www.gutenberg.org/cache/epub/3330/pg3330-images.html#id00008) — James Legge’s translation. Start with the three questions in 1.4.
+- [Plato, *Republic* II](https://www.gutenberg.org/cache/epub/1497/pg1497-images.html#link2H_4_0005) — Benjamin Jowett’s translation. Find “Gyges” for the [justice study path](plan/justice.md).
+
+For another translation, check the [open collections](resources/learning-resources.md#primary-text-and-source-access)
+or use the [edition guide](specs/edition-selection-spec.md) to compare copies.
+
+## Buying Rules
 
 - AU-first: QBD, Booktopia, Dymocks, local independent stores.
 - Compare on total landed cost (book + shipping), not sticker price only.
 - If imported option is cheaper after FX conversion, mark as priority fallback.
 
-## Price Snapshot 📌
+## Price Snapshot
 
 - Captured: 2026-02-28
 - Currency baseline: AUD
 - USD conversion used for quick compare: 1 USD ~= 1.58 AUD
 - Important: prices and stock move; re-check before purchase.
 
-## AU Priority Picks (Verified Subset) 🇦🇺
+## AU Priority Picks (Verified Subset)
 
-This table is a curated subset of high-availability picks, not the full author list.
+Each listing showed “Add to Cart” when checked. Confirm availability and shipping at checkout.
 
-| Thinker | Book | AU Link | AUD | Stock Note | Review |
-|---|---|---|---:|---|---|
-| Plato | The Republic (Collins Classics) | [QBD](https://www.qbd.com.au/collins-classics-republic/plato/9780008480080/) | 9.99 | Add to Cart | [Note](reviews/core-book-reviews.md#plato-republic) |
-| Aristotle | The Nicomachean Ethics (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-the-nicomachean-ethics/aristotle/9780140449495/) | 17.99 | Add to Cart | [Note](reviews/core-book-reviews.md#aristotle-nicomachean-ethics) |
-| Confucius | The Analects (Collins Classics) | [QBD](https://www.qbd.com.au/collins-classics-the-analects/confucius-james-legge/9780008663919/) | 9.99 | Add to Cart | [Note](reviews/core-book-reviews.md#confucius-analects) |
-| Marcus Aurelius | Meditations (standard edition) | [QBD](https://www.qbd.com.au/meditations/marcus-aurelius/9781800319721/) | 22.99 | Add to Cart | [Note](reviews/core-book-reviews.md#marcus-aurelius-meditations) |
-| Plotinus | The Enneads (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-the-enneads/plotinus/9780140445206/) | 32.99 | Add to Cart | [Note](reviews/core-book-reviews.md) |
-| Augustine | Confessions (Collins Classics) | [QBD](https://www.qbd.com.au/collins-classics-the-confessions-of-saint-augustine/saint-augustine/9780008480035/) | 9.99 | Add to Cart | [Note](reviews/core-book-reviews.md#augustine-confessions) |
-| Descartes | Discourse on Method and Meditations | [QBD](https://www.qbd.com.au/discourse-on-method-and-meditations-on-first-philosophy/ren-descartes/9780872204201/) | 10.95 | Add to Cart | [Note](reviews/core-book-reviews.md#descartes-meditations) |
-| Hobbes | Leviathan (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-leviathan/thomas-hobbes/9780141395098/) | 29.99 | Add to Cart | [Note](reviews/core-book-reviews.md#hobbes-leviathan) |
-| Spinoza | Ethics | [QBD](https://www.qbd.com.au/ethics/spinoza-benedict/9781840221190/) | 19.99 | Add to Cart | [Note](reviews/core-book-reviews.md#spinoza-ethics) |
-| Locke | Essay Concerning Human Understanding | [QBD](https://www.qbd.com.au/an-essay-concerning-human-understanding/john-locke/9781840227321/) | 19.99 | Add to Cart | [Note](reviews/core-book-reviews.md#locke-essay-concerning-human-understanding) |
-| Hume | An Enquiry concerning Human Understanding | [QBD](https://www.qbd.com.au/an-enquiry-concerning-human-understanding/david-hume/9780199549900/) | 32.99 | Add to Cart | [Note](reviews/core-book-reviews.md#hume-enquiry-concerning-human-understanding) |
-| Rousseau | The Social Contract (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-social-contract/jean-jacques-rousseau/9780140442014/) | 26.99 | Add to Cart | [Note](reviews/core-book-reviews.md#rousseau-social-contract) |
-| Kant | Groundwork for the Metaphysics of Morals | [QBD](https://www.qbd.com.au/groundwork-for-the-metaphysics-of-morals/immanuel-kant/9780198786191/) | 34.99 | Add to Cart | [Note](reviews/core-book-reviews.md#kant-groundwork-of-the-metaphysics-of-morals) |
-| Hegel | Phenomenology of Spirit | [QBD](https://www.qbd.com.au/phenomenology-of-spirit/georg-wilhelm-friedrich-hegel/9780198245971/) | 56.99 | Add to Cart | [Note](reviews/core-book-reviews.md#hegel-phenomenology-of-spirit) |
-| Kierkegaard | Fear and Trembling (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-fear-and-trembling/soren-kierkegaard/9780140444490/) | 26.99 | Add to Cart | [Note](reviews/core-book-reviews.md#kierkegaard-fear-and-trembling) |
-| Marx | The Communist Manifesto (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-the-communist-manifesto/karl-marx-friedrich-engels/9780140447576/) | 14.99 | Add to Cart | [Note](reviews/core-book-reviews.md#marx-communist-manifesto) |
-| Nietzsche | Beyond Good and Evil | [QBD](https://www.qbd.com.au/beyond-good-and-evil/friedrich-wilhelm-nietzsche-helen-zimmern/9780486298689/) | 12.99 | Add to Cart | [Note](reviews/core-book-reviews.md#nietzsche-beyond-good-and-evil) |
-| Russell | The Problems of Philosophy | [QBD](https://www.qbd.com.au/the-problems-of-philosophy/bertrand-russell/9780192854230/) | 31.99 | Add to Cart | [Note](reviews/core-book-reviews.md#russell-the-problems-of-philosophy) |
-| Wittgenstein | Philosophical Investigations (4th Ed) | [QBD](https://www.qbd.com.au/philosophical-investigations-4th-ed/ludwig-wittgenstein/9781405159296/) | 53.95 | Add to Cart | [Note](reviews/core-book-reviews.md#wittgenstein-philosophical-investigations) |
+| Thinker | Book | AU Link | AUD | Review |
+|---|---|---|---:|---|
+| Plato | The Republic (Collins Classics) | [QBD](https://www.qbd.com.au/collins-classics-republic/plato/9780008480080/) | 9.99 | [Note](reviews/core-book-reviews.md#plato-republic) |
+| Aristotle | The Nicomachean Ethics (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-the-nicomachean-ethics/aristotle/9780140449495/) | 17.99 | [Note](reviews/core-book-reviews.md#aristotle-nicomachean-ethics) |
+| Confucius | The Analects (Collins Classics) | [QBD](https://www.qbd.com.au/collins-classics-the-analects/confucius-james-legge/9780008663919/) | 9.99 | [Note](reviews/core-book-reviews.md#confucius-analects) |
+| Marcus Aurelius | Meditations (standard edition) | [QBD](https://www.qbd.com.au/meditations/marcus-aurelius/9781800319721/) | 22.99 | [Note](reviews/core-book-reviews.md#marcus-aurelius-meditations) |
+| Plotinus | The Enneads (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-the-enneads/plotinus/9780140445206/) | 32.99 | [Note](reviews/core-book-reviews.md#plotinus-enneads) |
+| Augustine | Confessions (Collins Classics) | [QBD](https://www.qbd.com.au/collins-classics-the-confessions-of-saint-augustine/saint-augustine/9780008480035/) | 9.99 | [Note](reviews/core-book-reviews.md#augustine-confessions) |
+| Descartes | Discourse on Method and Meditations | [QBD](https://www.qbd.com.au/discourse-on-method-and-meditations-on-first-philosophy/ren-descartes/9780872204201/) | 10.95 | [Note](reviews/core-book-reviews.md#descartes-meditations) |
+| Hobbes | Leviathan (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-leviathan/thomas-hobbes/9780141395098/) | 29.99 | [Note](reviews/core-book-reviews.md#hobbes-leviathan) |
+| Spinoza | Ethics | [QBD](https://www.qbd.com.au/ethics/spinoza-benedict/9781840221190/) | 19.99 | [Note](reviews/core-book-reviews.md#spinoza-ethics) |
+| Locke | Essay Concerning Human Understanding | [QBD](https://www.qbd.com.au/an-essay-concerning-human-understanding/john-locke/9781840227321/) | 19.99 | [Note](reviews/core-book-reviews.md#locke-essay-concerning-human-understanding) |
+| Hume | An Enquiry concerning Human Understanding | [QBD](https://www.qbd.com.au/an-enquiry-concerning-human-understanding/david-hume/9780199549900/) | 32.99 | [Note](reviews/core-book-reviews.md#hume-enquiry-concerning-human-understanding) |
+| Rousseau | The Social Contract (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-social-contract/jean-jacques-rousseau/9780140442014/) | 26.99 | [Note](reviews/core-book-reviews.md#rousseau-social-contract) |
+| Kant | Groundwork for the Metaphysics of Morals | [QBD](https://www.qbd.com.au/groundwork-for-the-metaphysics-of-morals/immanuel-kant/9780198786191/) | 34.99 | [Note](reviews/core-book-reviews.md#kant-groundwork-of-the-metaphysics-of-morals) |
+| Hegel | Phenomenology of Spirit | [QBD](https://www.qbd.com.au/phenomenology-of-spirit/georg-wilhelm-friedrich-hegel/9780198245971/) | 56.99 | [Note](reviews/core-book-reviews.md#hegel-phenomenology-of-spirit) |
+| Kierkegaard | Fear and Trembling (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-fear-and-trembling/soren-kierkegaard/9780140444490/) | 26.99 | [Note](reviews/core-book-reviews.md#kierkegaard-fear-and-trembling) |
+| Marx | The Communist Manifesto (Penguin Classics) | [QBD](https://www.qbd.com.au/penguin-classics-the-communist-manifesto/karl-marx-friedrich-engels/9780140447576/) | 14.99 | [Note](reviews/core-book-reviews.md#marx-communist-manifesto) |
+| Nietzsche | Beyond Good and Evil | [QBD](https://www.qbd.com.au/beyond-good-and-evil/friedrich-wilhelm-nietzsche-helen-zimmern/9780486298689/) | 12.99 | [Note](reviews/core-book-reviews.md#nietzsche-beyond-good-and-evil) |
+| Russell | The Problems of Philosophy | [QBD](https://www.qbd.com.au/the-problems-of-philosophy/bertrand-russell/9780192854230/) | 31.99 | [Note](reviews/core-book-reviews.md#russell-the-problems-of-philosophy) |
+| Wittgenstein | Philosophical Investigations (4th Ed) | [QBD](https://www.qbd.com.au/philosophical-investigations-4th-ed/ludwig-wittgenstein/9781405159296/) | 53.95 | [Note](reviews/core-book-reviews.md#wittgenstein-philosophical-investigations) |
 
-## Imported Fallbacks (Use When AU Stock Fails) 🌍
+## Imported Fallbacks (Use When AU Stock Fails)
 
 | Thinker | Book | Source | USD + Shipping | Approx AUD | Priority |
 |---|---|---|---:|---:|---|
@@ -52,7 +62,7 @@ This table is a curated subset of high-availability picks, not the full author l
 | Maimonides | Guide for the Perplexed (various editions) | [AbeBooks](https://www.abebooks.com/servlet/SearchResults?kn=maimonides+guide+for+the+perplexed&sts=t) | price varies | varies | Use compare mode |
 | Avicenna | Book of Healing / selections | [AbeBooks](https://www.abebooks.com/servlet/SearchResults?kn=avicenna+book+of+healing&sts=t) | 25.19 + 19.99 | 71.38 | Low (expensive landed cost) |
 
-## Full Author-to-Book Catalog 🧾
+## Full Author-to-Book Catalog
 
 Use this as the all-authors index. If a direct AU listing was not found, use the search link.
 
@@ -91,7 +101,7 @@ Use this as the all-authors index. If a direct AU listing was not found, use the
 | Foucault | Discipline and Punish | [QBD search](https://www.qbd.com.au/search/?q=michel+foucault+discipline+and+punish) |
 | Nussbaum | Creating Capabilities | [QBD search](https://www.qbd.com.au/search/?q=martha+nussbaum+creating+capabilities) |
 
-## Modern and Contemporary Starter Shelf 🌐
+## Modern and Contemporary Starter Shelf
 
 Use this shelf if you want a fast route into current debates on justice,
 identity, institutions, and global ethics.
@@ -105,13 +115,13 @@ identity, institutions, and global ethics.
 | Michel Foucault | *Discipline and Punish* | [QBD search](https://www.qbd.com.au/search/?q=michel+foucault+discipline+and+punish) | Power, surveillance, and modern institutions. |
 | Martha Nussbaum | *Creating Capabilities* | [QBD search](https://www.qbd.com.au/search/?q=martha+nussbaum+creating+capabilities) | Practical justice model used in policy and development. |
 
-## Reviews and Reading Notes ✍️
-
-- Go to `docs/reviews/core-book-reviews.md` for quick review notes and what to look for in each text.
-- Pair this with `docs/plan/study-plans.md` for sequencing.
-
-## Pricing Refresh Workflow 🔁
+## Pricing Refresh Workflow
 
 - Refresh cadence: review AU listings monthly and after major sale periods.
 - Source notes: record the store page used for each update and keep the capture date in `Price Snapshot`.
 - FX policy: when imported options are listed, use the RBA daily rate (or explicit fallback estimate) and record the assumption used.
+
+## Reviews and reading notes
+
+Check the [short review for your title](reviews/core-book-reviews.md), choose
+a [reading plan](plan/study-plans.md) and copy a [study template](template-library.md).
